@@ -58,25 +58,6 @@ I'm a student at **[1337 (42 Network)](https://1337.ma/)**, UM6P Rabat. I like l
 
 ---
 
-## 🎯 Current Focus
-
-```c
-typedef struct s_goals
-{
-    char    *now;
-    char    *next;
-    char    *always;
-}   t_goals;
-
-t_goals levi = {
-    .now    = "42 Common Core: algorithms & graphics in C",
-    .next   = "Unix programming: processes, pipes, signals",
-    .always = "Write clean, Norm-compliant, leak-free code"
-};
-```
-
----
-
 ## 📊 GitHub Stats
 
 <div align="center">
