@@ -26,18 +26,6 @@ I'm a student at **[1337 (42 Network)](https://1337.ma/)**, UM6P Rabat. I like l
 
 ---
 
-## 🚀 Projects
-
-| Project | Description | Language |
-|---------|-------------|----------|
-| [**Libft**](https://github.com/HamzaLaaz/LIBFT) | My own C standard library, rebuilt from scratch. It's the base for later 42 projects. | C |
-| [**ft_printf**](https://github.com/HamzaLaaz/ft_printf) | A re-implementation of `printf` with variadic arguments and format specifiers. | C |
-| [**get_next_line**](https://github.com/HamzaLaaz/get_next_line) | A function that reads a file descriptor one line at a time, using static variables and buffer management. | C |
-| [**push_swap**](https://github.com/HamzaLaaz/push_swap) | Sorts a stack of integers with a limited set of operations, using as few moves as possible. | C |
-| [**amazing-maze**](https://github.com/harunnoir/amazing-maze) | My version of the 42 *A-Maze-ing* project. | Python |
-
----
-
 ## 🛠️ Tech Stack
 
 ![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
