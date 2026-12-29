@@ -2,7 +2,7 @@
 
 # Hamza Laaz
 
-**Software engineering student at [1337](https://1337.ma/) (42 Network) building low-level systems in C, Python tools, and full-stack web apps.**
+**Software engineering student at [1337](https://1337.ma/) (42 Network) building low-level systems in C, Python tools.**
 
 Rabat, Morocco · `LEVI`
 
@@ -25,7 +25,6 @@ I study software engineering at **1337 (UM6P Rabat)**, part of the 42 Network. I
 | [**Call-Me-Maybe**](https://github.com/HamzaLaaz/Call-Me-Maybe) | Constrained-decoding function-calling pipeline turning natural-language prompts into schema-valid JSON calls using Qwen3-0.6B. | `Python` `uv` `LLM` |
 | [**Pac-Man**](https://github.com/HamzaLaaz/Pac-Man) | Playable arcade recreation featuring procedurally generated mazes and four autonomous ghosts driven by BFS pathfinding. | `Python` `MLX` `BFS` |
 | [**touchx**](https://github.com/HamzaLaaz/touchx) | Lightweight CLI tool that creates properly named source files with the right extension from plain words and a language flag. | `Python` `CLI` |
-| [**leetcode-solutions**](https://github.com/HamzaLaaz/leetcode-solutions) | Curated algorithm and data-structure solutions grouped by topic and difficulty with reusable templates and notes. | `Python` `DSA` |
 
 **42 C foundations:** [LIBFT](https://github.com/HamzaLaaz/LIBFT) · [ft_printf](https://github.com/HamzaLaaz/ft_printf) · [get_next_line](https://github.com/HamzaLaaz/get_next_line) · [push_swap](https://github.com/HamzaLaaz/push_swap)
 
@@ -41,13 +40,6 @@ I study software engineering at **1337 (UM6P Rabat)**, part of the 42 Network. I
       <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
       <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
       <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
-    </td>
-  </tr>
-  <tr>
-    <td><strong>Web &amp; Data</strong></td>
-    <td>
-      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
-      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
     </td>
   </tr>
   <tr>
