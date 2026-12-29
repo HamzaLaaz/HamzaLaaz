@@ -1,82 +1,77 @@
 <div align="center">
 
-# Hamza Laaz (LEVI)
+# Hamza Laaz
 
-**1337 Student · C Developer · Linux Enthusiast**
+**Software engineering student at [1337](https://1337.ma/) (42 Network) building low-level systems in C, Python tools, and full-stack web apps.**
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=24&duration=2800&pause=1500&color=A9FEF7&center=true&vCenter=true&width=700&lines=I+rebuild+the+libraries+I+use;Libft+%E2%86%92+ft_printf+%E2%86%92+get_next_line+%E2%86%92+push_swap;Debugging+with+printf%2C+GDB+and+Valgrind" alt="Typing SVG" />
-
-![Location](https://img.shields.io/badge/Rabat-Morocco-red?style=flat-square&logo=googlemaps&logoColor=white)
-![School](https://img.shields.io/badge/1337-UM6P-black?style=flat-square)
-![Language](https://img.shields.io/badge/Main_language-C-00599C?style=flat-square&logo=c&logoColor=white)
+Rabat, Morocco · `LEVI`
 
 </div>
 
 ---
 
-## 👨‍💻 About Me
+## About
 
-I'm a student at **[1337 (42 Network)](https://1337.ma/)**, UM6P Rabat. I like low-level programming, algorithms and Linux. I'd rather rebuild a tool from scratch than just call it, because that's how I learn how it works.
-
-- 🔭 **Working on:** the 42 Common Core, with a focus on algorithms and memory management
-- 🌱 **Learning:** data structures, Unix system programming, and graphics programming in C
-- 👯 **Open to:** collaborating on C and 42 projects
-- 💬 **Ask me about:** C, Linux, shell scripting, Git, algorithms
-- ⚡ **Fun fact:** I debug with `printf()` and I'm not ashamed of it 🐛
+I study software engineering at **1337 (UM6P Rabat)**, part of the 42 Network. I enjoy rebuilding fundamentals from scratch—memory allocators, multithreaded schedulers, pathfinding simulators, and CLI utilities—to understand how systems actually behave under the hood.
 
 ---
 
-## 🛠️ Tech Stack
+## Featured Projects
 
-![C](https://img.shields.io/badge/C-00599C?style=for-the-badge&logo=c&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Bash](https://img.shields.io/badge/Bash-4EAA25?style=for-the-badge&logo=gnu-bash&logoColor=white)
-![Makefile](https://img.shields.io/badge/Makefile-1E1E1E?style=for-the-badge&logo=cmake&logoColor=white)
+| Project | Description | Stack |
+|---|---|---|
+| [**Fly-in**](https://github.com/HamzaLaaz/Fly-in) | Multi-agent drone pathfinding simulator with space-time Dijkstra, capacity-constrained reservations, and interactive visualization. | `Python` `Pygame` `Algorithms` |
+| [**Codexion**](https://github.com/HamzaLaaz/Codexion) | Multithreaded concurrency simulation where coders share USB dongles under cooldowns and FIFO/EDF scheduling. | `C` `pthreads` `Mutexes` |
+| [**Call-Me-Maybe**](https://github.com/HamzaLaaz/Call-Me-Maybe) | Constrained-decoding function-calling pipeline turning natural-language prompts into schema-valid JSON calls using Qwen3-0.6B. | `Python` `uv` `LLM` |
+| [**Pac-Man**](https://github.com/HamzaLaaz/Pac-Man) | Playable arcade recreation featuring procedurally generated mazes and four autonomous ghosts driven by BFS pathfinding. | `Python` `MLX` `BFS` |
+| [**touchx**](https://github.com/HamzaLaaz/touchx) | Lightweight CLI tool that creates properly named source files with the right extension from plain words and a language flag. | `Python` `CLI` |
+| [**leetcode-solutions**](https://github.com/HamzaLaaz/leetcode-solutions) | Curated algorithm and data-structure solutions grouped by topic and difficulty with reusable templates and notes. | `Python` `DSA` |
 
-![Linux](https://img.shields.io/badge/Linux-FCC624?style=for-the-badge&logo=linux&logoColor=black)
-![Debian](https://img.shields.io/badge/Debian-A81D33?style=for-the-badge&logo=debian&logoColor=white)
-![Ubuntu](https://img.shields.io/badge/Ubuntu-E95420?style=for-the-badge&logo=ubuntu&logoColor=white)
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-![VS Code](https://img.shields.io/badge/VS_Code-007ACC?style=for-the-badge&logo=visual-studio-code&logoColor=white)
-![Vim](https://img.shields.io/badge/Vim-019733?style=for-the-badge&logo=vim&logoColor=white)
-![GDB](https://img.shields.io/badge/GDB-5C2D91?style=for-the-badge&logo=gnu&logoColor=white)
-![Valgrind](https://img.shields.io/badge/Valgrind-3776AB?style=for-the-badge&logo=v&logoColor=white)
-![VirtualBox](https://img.shields.io/badge/VirtualBox-183A61?style=for-the-badge&logo=virtualbox&logoColor=white)
+**42 C foundations:** [LIBFT](https://github.com/HamzaLaaz/LIBFT) · [ft_printf](https://github.com/HamzaLaaz/ft_printf) · [get_next_line](https://github.com/HamzaLaaz/get_next_line) · [push_swap](https://github.com/HamzaLaaz/push_swap)
 
 ---
 
-## 📊 GitHub Stats
+## Tech Stack
+
+<table>
+  <tr>
+    <td><strong>Languages</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/C-00599C?style=flat-square&logo=c&logoColor=white" alt="C" />
+      <img src="https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white" alt="Python" />
+      <img src="https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white" alt="TypeScript" />
+      <img src="https://img.shields.io/badge/Bash-4EAA25?style=flat-square&logo=gnubash&logoColor=white" alt="Bash" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Web &amp; Data</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" alt="Next.js" />
+      <img src="https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white" alt="MySQL" />
+    </td>
+  </tr>
+  <tr>
+    <td><strong>Systems &amp; Tooling</strong></td>
+    <td>
+      <img src="https://img.shields.io/badge/Linux-FCC624?style=flat-square&logo=linux&logoColor=black" alt="Linux" />
+      <img src="https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white" alt="Git" />
+      <img src="https://img.shields.io/badge/Docker-2496ED?style=flat-square&logo=docker&logoColor=white" alt="Docker" />
+      <img src="https://img.shields.io/badge/uv-DE5FE9?style=flat-square&logo=uv&logoColor=white" alt="uv" />
+      <img src="https://img.shields.io/badge/Make-1E1E1E?style=flat-square&logo=gnu&logoColor=white" alt="Make" />
+      <img src="https://img.shields.io/badge/GDB-5C2D91?style=flat-square&logo=gnu&logoColor=white" alt="GDB" />
+      <img src="https://img.shields.io/badge/Valgrind-3776AB?style=flat-square" alt="Valgrind" />
+    </td>
+  </tr>
+</table>
+
+---
+
+## Connect
 
 <div align="center">
-  <img width="49%" src="https://github-readme-stats.vercel.app/api?username=HamzaLaaz&show_icons=true&theme=radical&hide_border=true&count_private=true" alt="GitHub Stats" />
-  <img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=HamzaLaaz&layout=compact&theme=radical&hide_border=true&langs_count=6" alt="Top Languages" />
-</div>
 
-<div align="center">
-  <img src="https://raw.githubusercontent.com/HamzaLaaz/HamzaLaaz/output/github-contribution-grid-snake-dark.svg" alt="Contribution snake" />
-</div>
-
----
-
-## 📚 What I Learn From
-
-- 📖 *The C Programming Language* (K&R), *Operating Systems: Three Easy Pieces*
-- 🎥 The Cherno, Low Level Learning, Jacob Sorber
-- 🌐 42 Intranet, LeetCode, GeeksforGeeks
-- 💡 `man` pages, peer evaluations
-
----
-
-## 📫 Let's Connect
-
-<div align="center">
-
-[![LeetCode](https://img.shields.io/badge/LeetCode-levi00-FFA116?style=for-the-badge&logo=leetcode&logoColor=white)](https://leetcode.com/u/levi00/)
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/hamza-laaz)
-
-*"The only way to learn a new programming language is by writing programs in it."* — Dennis Ritchie
-
-⭐ If you like my repos, leave a star!
+[![GitHub](https://img.shields.io/badge/GitHub-HamzaLaaz-181717?style=flat-square&logo=github&logoColor=white)](https://github.com/HamzaLaaz)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-hamza--laaz-0A66C2?style=flat-square&logo=linkedin&logoColor=white)](https://linkedin.com/in/hamza-laaz)
+[![LeetCode](https://img.shields.io/badge/LeetCode-levi00-FFA116?style=flat-square&logo=leetcode&logoColor=white)](https://leetcode.com/u/levi00/)
 
 </div>
